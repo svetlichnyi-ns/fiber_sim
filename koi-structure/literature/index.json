@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "run_id": "a370a083ab997598_20261224T231800",
+      "query_hash": "a370a083ab997598",
+      "question": "При каких условиях нелинейные методы компенсации (Volterra, DBP) превосходят линейную CDC и на каких данных это проверено?",
+      "created_at": "2026-12-24T23:23:38Z",
+      "n_papers": 4,
+      "n_workers": 4,
+      "cluster_backend": "heuristic_fallback",
+      "report_path": "literature/a370a083ab997598_20261224T231800/report.md"
+    }
+  ]
+}

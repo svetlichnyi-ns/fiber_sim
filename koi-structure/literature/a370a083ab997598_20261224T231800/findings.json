@@ -1,0 +1,81 @@
+{
+  "question": "При каких условиях нелинейные методы компенсации (Volterra, DBP) превосходят линейную CDC и на каких данных это проверено?",
+  "findings": [
+    {
+      "paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "paper_url": "https://doi.org/10.1109/JLT.2008.927791",
+      "answer": "DBP (цифровая обратная propagate-модель) превосходит чисто линейную компенсацию в сценариях, где доминируют совместно дисперсия и нелинейность волокна: BP компенсирует и дисперсию, и нелинейность при когерентном детектировании. Проверка выполнена на симуляциях RZ-QPSK в наземных системах с инлайн-усилением и дисперсионной компенсацией; выигрыши зависят от шага SSFM, частоты дискретизации и карты дисперсии.",
+      "solution_summary": "Цифровая backpropagation через неитеративный асимметричный SSFM для решения обратного NLSE; совместная компенсация дисперсии и керровской нелинейности.",
+      "quotes": [
+        {
+          "text": "We study the use of digital backpropagation (BP) in conjunction with coherent detection to jointly mitigate dispersion and fiber nonlinearity.",
+          "why": "Прямо формулирует цель DBP: совместная компенсация дисперсии и нелинейности (то, чего линейная CDC по определению не делает)."
+        },
+        {
+          "text": "We propose a noniterative asymmetric split-step Fourier method (SSFM) for solving the inverse nonlinear Schrodinger equation (NLSE).",
+          "why": "Описывает механизм нелинейной компенсации (обратное NLSE через SSFM)."
+        },
+        {
+          "text": "Using simulation results for RZ-QPSK transmitted over terrestrial systems with inline amplification and dispersion compensation, we obtain heuristics for the step size and sampling rate requirements, as well as the optimal dispersion map.",
+          "why": "Указывает условия/данные проверки: симуляции, RZ-QPSK, наземные системы с инлайн-усилением и дисперсионной компенсацией."
+        }
+      ]
+    },
+    {
+      "paper_title": "Digital signal processing for coherent optical communication systems",
+      "paper_url": "https://doi.org/10.1109/LPT.2008.2008643",
+      "answer": "По доступным метаданным статья посвящена цифровой обработке сигналов для когерентных оптических систем (DSP/CDC как часть приёмника), но полный текст/абстракт по DOI из Zotero не был получен через открытые API. Поэтому из этого источника нельзя достоверно извлечь условия преимущества Volterra/DBP над линейной CDC или детали наборов данных; требуется чтение PDF/полного текста.",
+      "solution_summary": "DSP для когерентных оптических систем (метаданные; вероятно включает компенсацию дисперсии/эквализацию, но текст недоступен).",
+      "quotes": [
+        {
+          "text": "Digital signal processing for coherent optical communication systems. (Полный текст/абстракт по указанному DOI в Zotero недоступны через открытые API; метаданные: Savory, IEEE Photonics Technol. Lett., 2008, DOI 10.1109/LPT.2008.2008643.)",
+          "why": "Фиксирует ограничение доступности источника: только метаданные, без извлекаемого текста."
+        }
+      ]
+    },
+    {
+      "paper_title": "Capacity limits of optical fiber networks",
+      "paper_url": "https://doi.org/10.1109/JLT.2009.2039464",
+      "answer": "Статья задаёт пределы ёмкости оптоволоконных сетей и показывает, что нелинейность Керра является критическим ограничением («fiber channel»). Это обосновывает, когда нелинейная компенсация потенциально нужна: в режимах, где Kerr-нелинейность ограничивает capacity/дальность. Однако работа не сравнивает DBP/Volterra с линейной CDC как алгоритмы приёмника; сравнение делается на уровне сценариев передачи, карт дисперсии, расстояний и форматов модуляции (оценка предела ёмкости).",
+      "solution_summary": "Информационно-теоретическая оценка предела ёмкости fiber channel с учётом шума и Kerr-нелинейности; анализ сценариев передачи и impairment mitigation techniques на уровне системы.",
+      "quotes": [
+        {
+          "text": "We describe a method to estimate the capacity limit of fiber-optic communication systems (or ¿fiber channels¿) based on information theory.",
+          "why": "Показывает тип результата: оценка предела ёмкости, а не сравнение DSP-компенсаторов."
+        },
+        {
+          "text": "Part 2 is devoted specifically to the \"fiber channel.'' We review the physical phenomena present in transmission over optical fiber networks, including sources of noise, the need for optical filtering in optically-routed networks, and, most critically, the presence of fiber Kerr nonlinearity.",
+          "why": "Указывает, что Kerr-нелинейность — ключевой лимитирующий фактор, создающий нишу для нелинейной компенсации."
+        },
+        {
+          "text": "We describe various transmission scenarios and impairment mitigation techniques, and define a fiber channel deemed to be the most relevant for communication over optically-routed networks.",
+          "why": "Подтверждает, что mitigation techniques обсуждаются на уровне сценариев, без прямого сравнения Volterra/DBP vs CDC."
+        },
+        {
+          "text": "Several scenarios are considered, including uniform and optimized ring constellations, different fiber dispersion maps, and varying transmission distances.",
+          "why": "Уточняет данные/условия проверки: сценарии с кольцевыми созвездиями, разными картами дисперсии и дальностями."
+        }
+      ]
+    },
+    {
+      "paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "paper_url": "https://doi.org/10.1364/JOSAB.28.000A1",
+      "answer": "Обзор по нелинейной оптике волокна даёт физическую основу: нелинейные эффекты (SPM, XPM, FWM, стимулированное рамановское рассеяние) существенны при распространении импульсов и описываются NLSE. Это объясняет, почему линейная CDC (компенсация только дисперсии) недостаточна в нелинейном режиме, но статья не содержит сравнения алгоритмов Volterra/DBP vs CDC и не приводит экспериментальных наборов данных для такого сравнения.",
+      "solution_summary": "Исторический/физический обзор нелинейной волоконной оптики и NLSE-явлений (SPM/XPM/FWM/SRS), без алгоритмического сравнения DSP-компенсаторов.",
+      "quotes": [
+        {
+          "text": "This review begins with an historical introduction to the field of nonlinear fiber optics and then focuses on the propagation of short optical pulses inside optical fibers.",
+          "why": "Фиксирует жанр источника: обзор по физике нелинейной волоконной оптики."
+        },
+        {
+          "text": "The underlying nonlinear Schrodinger equation is used to discuss the nonlinear phenomenon of self-phase modulation that leads to the formation of solitons in the presence of anomalous dispersion.",
+          "why": "Показывает физическую модель (NLSE/SPM), из-за которой линейной компенсации дисперсии может быть недостаточно."
+        },
+        {
+          "text": "The last part describes applications resulting from nonlinear phenomena, such as cross-phase modulation, stimulated Raman scattering, and four-wave mixing.",
+          "why": "Перечисляет нелинейные эффекты, которые должны учитывать нелинейные компенсаторы."
+        }
+      ]
+    }
+  ]
+}

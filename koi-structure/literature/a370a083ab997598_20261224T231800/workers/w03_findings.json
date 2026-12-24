@@ -1,0 +1,29 @@
+{
+  "worker_id": "w03",
+  "findings": [
+    {
+      "paper_title": "Capacity limits of optical fiber networks",
+      "paper_url": "https://doi.org/10.1109/JLT.2009.2039464",
+      "answer": "Статья задаёт пределы ёмкости оптоволоконных сетей и показывает, что нелинейность Керра является критическим ограничением («fiber channel»). Это обосновывает, когда нелинейная компенсация потенциально нужна: в режимах, где Kerr-нелинейность ограничивает capacity/дальность. Однако работа не сравнивает DBP/Volterra с линейной CDC как алгоритмы приёмника; сравнение делается на уровне сценариев передачи, карт дисперсии, расстояний и форматов модуляции (оценка предела ёмкости).",
+      "solution_summary": "Информационно-теоретическая оценка предела ёмкости fiber channel с учётом шума и Kerr-нелинейности; анализ сценариев передачи и impairment mitigation techniques на уровне системы.",
+      "quotes": [
+        {
+          "text": "We describe a method to estimate the capacity limit of fiber-optic communication systems (or ¿fiber channels¿) based on information theory.",
+          "why": "Показывает тип результата: оценка предела ёмкости, а не сравнение DSP-компенсаторов."
+        },
+        {
+          "text": "Part 2 is devoted specifically to the \"fiber channel.'' We review the physical phenomena present in transmission over optical fiber networks, including sources of noise, the need for optical filtering in optically-routed networks, and, most critically, the presence of fiber Kerr nonlinearity.",
+          "why": "Указывает, что Kerr-нелинейность — ключевой лимитирующий фактор, создающий нишу для нелинейной компенсации."
+        },
+        {
+          "text": "We describe various transmission scenarios and impairment mitigation techniques, and define a fiber channel deemed to be the most relevant for communication over optically-routed networks.",
+          "why": "Подтверждает, что mitigation techniques обсуждаются на уровне сценариев, без прямого сравнения Volterra/DBP vs CDC."
+        },
+        {
+          "text": "Several scenarios are considered, including uniform and optimized ring constellations, different fiber dispersion maps, and varying transmission distances.",
+          "why": "Уточняет данные/условия проверки: сценарии с кольцевыми созвездиями, разными картами дисперсии и дальностями."
+        }
+      ]
+    }
+  ]
+}

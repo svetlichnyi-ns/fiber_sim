@@ -1,0 +1,70 @@
+{
+  "edges": [
+    {
+      "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "b": "Digital signal processing for coherent optical communication systems",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.3,
+      "rationales": [
+        "Оба про DSP/компенсацию в когерентных системах, но у Savory недоступен текст; нельзя подтвердить, что решение совпадает с DBP (обратное NLSE).",
+        "Текст Savory недоступен; по названию тема близка (DSP для когерентных систем), но совпадение решения с DBP не подтверждается."
+      ]
+    },
+    {
+      "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "b": "Capacity limits of optical fiber networks",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.71,
+      "rationales": [
+        "Essiambre оценивает предел ёмкости fiber channel с Kerr-нелинейностью и общие mitigation techniques; Ip&Kahn предлагают конкретный алгоритм DBP (асимметричный SSFM) для компенсации. Общая проблема, но разный класс решения.",
+        "Обе работы связывают Kerr-нелинейность с ограничением передачи, но Essiambre считает capacity limit и сценарии mitigation, а Ip&Kahn реализуют конкретный DBP-компенсатор. Разный уровень решения."
+      ]
+    },
+    {
+      "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "b": "Nonlinear fiber optics: its history and recent progress",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.765,
+      "rationales": [
+        "Agrawal — физический обзор NLSE/нелинейных эффектов; Ip&Kahn используют обратное NLSE как прикладной DSP-алгоритм компенсации. Это основа и применение, а не одинаковое решение.",
+        "Ip&Kahn решают обратное NLSE численно (SSFM) для компенсации; Agrawal обзорно описывает NLSE/нелинейные эффекты. Связь причинно-следственная (физика -> компенсация), но решение не одинаковое."
+      ]
+    },
+    {
+      "a": "Digital signal processing for coherent optical communication systems",
+      "b": "Capacity limits of optical fiber networks",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.275,
+      "rationales": [
+        "Нет текста Savory; Essiambre — теоретический предел ёмкости, вероятно другой тип вклада.",
+        "Текст Savory недоступен; по метаданным — DSP для когерентных систем, не оценка capacity limit."
+      ]
+    },
+    {
+      "a": "Digital signal processing for coherent optical communication systems",
+      "b": "Nonlinear fiber optics: its history and recent progress",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.3,
+      "rationales": [
+        "Нет текста Savory; Agrawal — обзор нелинейной физики волокна, а не DSP-компенсация.",
+        "Текст Savory недоступен; по названию это DSP-приёмник, а не обзор нелинейной физики."
+      ]
+    },
+    {
+      "a": "Capacity limits of optical fiber networks",
+      "b": "Nonlinear fiber optics: its history and recent progress",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.61,
+      "rationales": [
+        "Agrawal даёт физическую базу NLSE/нелинейных эффектов; Essiambre использует Kerr-нелинейность как элемент модели capacity fiber channel. Общее основание, но не одно и то же решение.",
+        "Обе учитывают Kerr-нелинейность/NLSE-физику, но Essiambre — capacity-limit анализ систем, Agrawal — обзор нелинейной волоконной оптики. Разные задачи и решения."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "worker_id": "w03",
+  "judgments": [
+    {
+      "their_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "my_paper_title": "Capacity limits of optical fiber networks",
+      "similar": false,
+      "confidence": 0.7,
+      "rationale": "Обе работы связывают Kerr-нелинейность с ограничением передачи, но Essiambre считает capacity limit и сценарии mitigation, а Ip&Kahn реализуют конкретный DBP-компенсатор. Разный уровень решения."
+    },
+    {
+      "their_paper_title": "Digital signal processing for coherent optical communication systems",
+      "my_paper_title": "Capacity limits of optical fiber networks",
+      "similar": false,
+      "confidence": 0.25,
+      "rationale": "Текст Savory недоступен; по метаданным — DSP для когерентных систем, не оценка capacity limit."
+    },
+    {
+      "their_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "my_paper_title": "Capacity limits of optical fiber networks",
+      "similar": false,
+      "confidence": 0.6,
+      "rationale": "Agrawal даёт физическую базу NLSE/нелинейных эффектов; Essiambre использует Kerr-нелинейность как элемент модели capacity fiber channel. Общее основание, но не одно и то же решение."
+    }
+  ]
+}

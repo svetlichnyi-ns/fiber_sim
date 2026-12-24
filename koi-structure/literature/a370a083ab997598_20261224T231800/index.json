@@ -1,0 +1,395 @@
+{
+  "run_id": "a370a083ab997598_20261224T231800",
+  "query_hash": "a370a083ab997598",
+  "question": "При каких условиях нелинейные методы компенсации (Volterra, DBP) превосходят линейную CDC и на каких данных это проверено?",
+  "created_at": "2026-12-24T23:23:38Z",
+  "n_papers": 4,
+  "n_workers": 4,
+  "cluster_backend": "heuristic_fallback",
+  "readable_status": {
+    "HKH83KPJ": "abstract_only_openalex",
+    "CCR2SA52": "metadata_only_doi_unresolved_for_text",
+    "2D8KJ5GW": "abstract_only_openalex",
+    "ISS7Q497": "abstract_only_openalex"
+  },
+  "clusters": [
+    {
+      "key": "dbp-dsp-compensation",
+      "label": "DBP как нелинейная DSP-компенсация",
+      "description": "Конкретный приёмный алгоритм цифровой обратной propagate-модели, совместно компенсирующий дисперсию и Kerr-нелинейность.",
+      "similarity_basis": "Решение формулируется как численное обращение NLSE/SSFM в когерентном приёмнике для компенсации нелинейных и линейных искажений.",
+      "paper_titles": [
+        "Compensation of dispersion and nonlinear impairments using digital backpropagation"
+      ],
+      "papers": [
+        {
+          "title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+          "url": "https://doi.org/10.1109/JLT.2008.927791",
+          "authors": [
+            "Ip",
+            "Kahn"
+          ],
+          "year": 2008,
+          "cluster_key": "dbp-dsp-compensation",
+          "primary_cluster_key": "dbp-dsp-compensation",
+          "tldr": "DBP с асимметричным SSFM компенсирует дисперсию и Kerr-нелинейность в когерентном приёмнике.",
+          "query_answer": "Превосходит линейную CDC в режимах совместного действия дисперсии и нелинейности при когерентном детектировании; проверено на симуляциях RZ-QPSK в наземных системах с inline amplification и dispersion compensation.",
+          "quotes": [
+            {
+              "text": "We study the use of digital backpropagation (BP) in conjunction with coherent detection to jointly mitigate dispersion and fiber nonlinearity.",
+              "why": "Показывает, что DBP закрывает и нелинейность, и дисперсию — за пределами линейной CDC."
+            },
+            {
+              "text": "Using simulation results for RZ-QPSK transmitted over terrestrial systems with inline amplification and dispersion compensation, we obtain heuristics for the step size and sampling rate requirements, as well as the optimal dispersion map.",
+              "why": "Данные/условия проверки: симуляции RZ-QPSK, terrestrial, inline amplification, dispersion compensation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nl-physics-capacity-context",
+      "label": "Физика нелинейности и пределы ёмкости",
+      "description": "Работы, задающие физическую/информационно-теоретическую основу: Kerr-нелинейность ограничивает передачу, поэтому нелинейная компенсация потенциально полезна.",
+      "similarity_basis": "Обе опираются на Kerr/NLSE-нелинейность как главный механизм ограничения, но не дают прямого алгоритмического сравнения Volterra/DBP с линейной CDC.",
+      "paper_titles": [
+        "Capacity limits of optical fiber networks",
+        "Nonlinear fiber optics: its history and recent progress"
+      ],
+      "papers": [
+        {
+          "title": "Capacity limits of optical fiber networks",
+          "url": "https://doi.org/10.1109/JLT.2009.2039464",
+          "authors": [
+            "Essiambre",
+            "Germer",
+            "Winzer",
+            "Foschini"
+          ],
+          "year": 2010,
+          "cluster_key": "nl-physics-capacity-context",
+          "primary_cluster_key": "nl-physics-capacity-context",
+          "tldr": "Оценка предела ёмкости fiber channel показывает Kerr-нелинейность как ключевое ограничение.",
+          "query_answer": "Не сравнивает DBP/Volterra с CDC; даёт контекст, что нелинейная компенсация актуальна в нелинейно-ограниченных сценариях (разные dispersion maps, расстояния, созвездия).",
+          "quotes": [
+            {
+              "text": "Part 2 is devoted specifically to the \"fiber channel.'' We review the physical phenomena present in transmission over optical fiber networks, including sources of noise, the need for optical filtering in optically-routed networks, and, most critically, the presence of fiber Kerr nonlinearity.",
+              "why": "Фиксирует Kerr-нелинейность как критическое ограничение, где линейная CDC недостаточна."
+            },
+            {
+              "text": "Several scenarios are considered, including uniform and optimized ring constellations, different fiber dispersion maps, and varying transmission distances.",
+              "why": "Условия/сценарии оценки (не сравнение алгоритмов)."
+            }
+          ]
+        },
+        {
+          "title": "Nonlinear fiber optics: its history and recent progress",
+          "url": "https://doi.org/10.1364/JOSAB.28.000A1",
+          "authors": [
+            "Agrawal"
+          ],
+          "year": 2011,
+          "cluster_key": "nl-physics-capacity-context",
+          "primary_cluster_key": "nl-physics-capacity-context",
+          "tldr": "Обзор NLSE и нелинейных эффектов в волокне (SPM/XPM/FWM/SRS) как физической основы нелинейных искажений.",
+          "query_answer": "Не сравнивает DBP/Volterra с CDC; объясняет, почему при значимой нелинейности одной линейной CDC недостаточно.",
+          "quotes": [
+            {
+              "text": "The underlying nonlinear Schrodinger equation is used to discuss the nonlinear phenomenon of self-phase modulation that leads to the formation of solitons in the presence of anomalous dispersion.",
+              "why": "NLSE/SPM — механизм, требующий нелинейной компенсации сверх CDC."
+            },
+            {
+              "text": "The last part describes applications resulting from nonlinear phenomena, such as cross-phase modulation, stimulated Raman scattering, and four-wave mixing.",
+              "why": "Перечень нелинейных эффектов, не устраняемых линейной CDC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "unreadable-metadata-only",
+      "label": "Недоступный текст (только метаданные)",
+      "description": "Источник из коллекции, для которого не удалось извлечь абстракт/полный текст через доступные API; по названию релевантен DSP для когерентных систем.",
+      "similarity_basis": "Недостаточно текста для содержательного сравнения решения.",
+      "paper_titles": [
+        "Digital signal processing for coherent optical communication systems"
+      ],
+      "papers": [
+        {
+          "title": "Digital signal processing for coherent optical communication systems",
+          "url": "https://doi.org/10.1109/LPT.2008.2008643",
+          "authors": [
+            "Savory"
+          ],
+          "year": 2008,
+          "cluster_key": "unreadable-metadata-only",
+          "primary_cluster_key": "unreadable-metadata-only",
+          "tldr": "Метаданные Zotero: DSP для когерентных оптических систем (текст недоступен через API).",
+          "query_answer": "Недостаточно данных: абстракт/полный текст не извлечён, подтвердить условия/данные сравнения Volterra/DBP vs CDC нельзя.",
+          "quotes": [
+            {
+              "text": "Digital signal processing for coherent optical communication systems. (Полный текст/абстракт по указанному DOI в Zotero недоступны через открытые API; метаданные: Savory, IEEE Photonics Technol. Lett., 2008, DOI 10.1109/LPT.2008.2008643.)",
+              "why": "Фиксирует отсутствие извлекаемого текста."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "paper_assignments": [
+    {
+      "paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "primary_cluster_key": "dbp-dsp-compensation",
+      "cluster_keys": [
+        "dbp-dsp-compensation"
+      ],
+      "membership_scores": {
+        "dbp-dsp-compensation": 1.0
+      },
+      "rationale": "Единственная работа с явным алгоритмом DBP и симуляционной проверкой условий выигрыша над линейной компенсацией дисперсии."
+    },
+    {
+      "paper_title": "Capacity limits of optical fiber networks",
+      "primary_cluster_key": "nl-physics-capacity-context",
+      "cluster_keys": [
+        "nl-physics-capacity-context"
+      ],
+      "membership_scores": {
+        "nl-physics-capacity-context": 0.95
+      },
+      "rationale": "Оценивает capacity limit и роль Kerr-нелинейности; даёт контекст условий, но не сравнение DBP/Volterra vs CDC."
+    },
+    {
+      "paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "primary_cluster_key": "nl-physics-capacity-context",
+      "cluster_keys": [
+        "nl-physics-capacity-context"
+      ],
+      "membership_scores": {
+        "nl-physics-capacity-context": 0.95
+      },
+      "rationale": "Физический обзор NLSE/нелинейных эффектов; объясняет механизм, но не алгоритмическое сравнение."
+    },
+    {
+      "paper_title": "Digital signal processing for coherent optical communication systems",
+      "primary_cluster_key": "unreadable-metadata-only",
+      "cluster_keys": [
+        "unreadable-metadata-only"
+      ],
+      "membership_scores": {
+        "unreadable-metadata-only": 1.0
+      },
+      "rationale": "Полный текст/абстракт не извлечён (Zotero-метаданные + DOI не разрешился в доступный текст через API)."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "url": "https://doi.org/10.1109/JLT.2008.927791",
+      "authors": [
+        "Ip",
+        "Kahn"
+      ],
+      "year": 2008,
+      "cluster_key": "dbp-dsp-compensation",
+      "primary_cluster_key": "dbp-dsp-compensation",
+      "tldr": "DBP с асимметричным SSFM компенсирует дисперсию и Kerr-нелинейность в когерентном приёмнике.",
+      "query_answer": "Превосходит линейную CDC в режимах совместного действия дисперсии и нелинейности при когерентном детектировании; проверено на симуляциях RZ-QPSK в наземных системах с inline amplification и dispersion compensation.",
+      "quotes": [
+        {
+          "text": "We study the use of digital backpropagation (BP) in conjunction with coherent detection to jointly mitigate dispersion and fiber nonlinearity.",
+          "why": "Показывает, что DBP закрывает и нелинейность, и дисперсию — за пределами линейной CDC."
+        },
+        {
+          "text": "Using simulation results for RZ-QPSK transmitted over terrestrial systems with inline amplification and dispersion compensation, we obtain heuristics for the step size and sampling rate requirements, as well as the optimal dispersion map.",
+          "why": "Данные/условия проверки: симуляции RZ-QPSK, terrestrial, inline amplification, dispersion compensation."
+        }
+      ]
+    },
+    {
+      "title": "Capacity limits of optical fiber networks",
+      "url": "https://doi.org/10.1109/JLT.2009.2039464",
+      "authors": [
+        "Essiambre",
+        "Germer",
+        "Winzer",
+        "Foschini"
+      ],
+      "year": 2010,
+      "cluster_key": "nl-physics-capacity-context",
+      "primary_cluster_key": "nl-physics-capacity-context",
+      "tldr": "Оценка предела ёмкости fiber channel показывает Kerr-нелинейность как ключевое ограничение.",
+      "query_answer": "Не сравнивает DBP/Volterra с CDC; даёт контекст, что нелинейная компенсация актуальна в нелинейно-ограниченных сценариях (разные dispersion maps, расстояния, созвездия).",
+      "quotes": [
+        {
+          "text": "Part 2 is devoted specifically to the \"fiber channel.'' We review the physical phenomena present in transmission over optical fiber networks, including sources of noise, the need for optical filtering in optically-routed networks, and, most critically, the presence of fiber Kerr nonlinearity.",
+          "why": "Фиксирует Kerr-нелинейность как критическое ограничение, где линейная CDC недостаточна."
+        },
+        {
+          "text": "Several scenarios are considered, including uniform and optimized ring constellations, different fiber dispersion maps, and varying transmission distances.",
+          "why": "Условия/сценарии оценки (не сравнение алгоритмов)."
+        }
+      ]
+    },
+    {
+      "title": "Nonlinear fiber optics: its history and recent progress",
+      "url": "https://doi.org/10.1364/JOSAB.28.000A1",
+      "authors": [
+        "Agrawal"
+      ],
+      "year": 2011,
+      "cluster_key": "nl-physics-capacity-context",
+      "primary_cluster_key": "nl-physics-capacity-context",
+      "tldr": "Обзор NLSE и нелинейных эффектов в волокне (SPM/XPM/FWM/SRS) как физической основы нелинейных искажений.",
+      "query_answer": "Не сравнивает DBP/Volterra с CDC; объясняет, почему при значимой нелинейности одной линейной CDC недостаточно.",
+      "quotes": [
+        {
+          "text": "The underlying nonlinear Schrodinger equation is used to discuss the nonlinear phenomenon of self-phase modulation that leads to the formation of solitons in the presence of anomalous dispersion.",
+          "why": "NLSE/SPM — механизм, требующий нелинейной компенсации сверх CDC."
+        },
+        {
+          "text": "The last part describes applications resulting from nonlinear phenomena, such as cross-phase modulation, stimulated Raman scattering, and four-wave mixing.",
+          "why": "Перечень нелинейных эффектов, не устраняемых линейной CDC."
+        }
+      ]
+    },
+    {
+      "title": "Digital signal processing for coherent optical communication systems",
+      "url": "https://doi.org/10.1109/LPT.2008.2008643",
+      "authors": [
+        "Savory"
+      ],
+      "year": 2008,
+      "cluster_key": "unreadable-metadata-only",
+      "primary_cluster_key": "unreadable-metadata-only",
+      "tldr": "Метаданные Zotero: DSP для когерентных оптических систем (текст недоступен через API).",
+      "query_answer": "Недостаточно данных: абстракт/полный текст не извлечён, подтвердить условия/данные сравнения Volterra/DBP vs CDC нельзя.",
+      "quotes": [
+        {
+          "text": "Digital signal processing for coherent optical communication systems. (Полный текст/абстракт по указанному DOI в Zotero недоступны через открытые API; метаданные: Savory, IEEE Photonics Technol. Lett., 2008, DOI 10.1109/LPT.2008.2008643.)",
+          "why": "Фиксирует отсутствие извлекаемого текста."
+        }
+      ]
+    }
+  ],
+  "similarity": {
+    "edges": [
+      {
+        "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+        "b": "Digital signal processing for coherent optical communication systems",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.3,
+        "rationales": [
+          "Оба про DSP/компенсацию в когерентных системах, но у Savory недоступен текст; нельзя подтвердить, что решение совпадает с DBP (обратное NLSE).",
+          "Текст Savory недоступен; по названию тема близка (DSP для когерентных систем), но совпадение решения с DBP не подтверждается."
+        ]
+      },
+      {
+        "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+        "b": "Capacity limits of optical fiber networks",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.71,
+        "rationales": [
+          "Essiambre оценивает предел ёмкости fiber channel с Kerr-нелинейностью и общие mitigation techniques; Ip&Kahn предлагают конкретный алгоритм DBP (асимметричный SSFM) для компенсации. Общая проблема, но разный класс решения.",
+          "Обе работы связывают Kerr-нелинейность с ограничением передачи, но Essiambre считает capacity limit и сценарии mitigation, а Ip&Kahn реализуют конкретный DBP-компенсатор. Разный уровень решения."
+        ]
+      },
+      {
+        "a": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+        "b": "Nonlinear fiber optics: its history and recent progress",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.765,
+        "rationales": [
+          "Agrawal — физический обзор NLSE/нелинейных эффектов; Ip&Kahn используют обратное NLSE как прикладной DSP-алгоритм компенсации. Это основа и применение, а не одинаковое решение.",
+          "Ip&Kahn решают обратное NLSE численно (SSFM) для компенсации; Agrawal обзорно описывает NLSE/нелинейные эффекты. Связь причинно-следственная (физика -> компенсация), но решение не одинаковое."
+        ]
+      },
+      {
+        "a": "Digital signal processing for coherent optical communication systems",
+        "b": "Capacity limits of optical fiber networks",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.275,
+        "rationales": [
+          "Нет текста Savory; Essiambre — теоретический предел ёмкости, вероятно другой тип вклада.",
+          "Текст Savory недоступен; по метаданным — DSP для когерентных систем, не оценка capacity limit."
+        ]
+      },
+      {
+        "a": "Digital signal processing for coherent optical communication systems",
+        "b": "Nonlinear fiber optics: its history and recent progress",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.3,
+        "rationales": [
+          "Нет текста Savory; Agrawal — обзор нелинейной физики волокна, а не DSP-компенсация.",
+          "Текст Savory недоступен; по названию это DSP-приёмник, а не обзор нелинейной физики."
+        ]
+      },
+      {
+        "a": "Capacity limits of optical fiber networks",
+        "b": "Nonlinear fiber optics: its history and recent progress",
+        "similar_votes": 0,
+        "dissimilar_votes": 2,
+        "mean_confidence": 0.61,
+        "rationales": [
+          "Agrawal даёт физическую базу NLSE/нелинейных эффектов; Essiambre использует Kerr-нелинейность как элемент модели capacity fiber channel. Общее основание, но не одно и то же решение.",
+          "Обе учитывают Kerr-нелинейность/NLSE-физику, но Essiambre — capacity-limit анализ систем, Agrawal — обзор нелинейной волоконной оптики. Разные задачи и решения."
+        ]
+      }
+    ]
+  },
+  "rw_critique": {
+    "rounds": [
+      {
+        "round": 1,
+        "answers_question": false,
+        "score": 62,
+        "summary": "Черновик отвечает на часть вопроса: даёт условие/данные для DBP из [1] и объясняет, почему CDC недостаточна в нелинейном режиме. Но он не покрывает Volterra (в подборке нет такой работы) и явно не разделяет «проверено на данных» по типам данных; также есть риск читательской неоднозначности про отсутствие экспериментальных данных вне [1].",
+        "gaps": [
+          "Нет подтверждённого источника по Volterra в выбранной коллекции — нужно прямо зафиксировать этот пробел.",
+          "Нужно явно перечислить, какие статьи реально прочитаны (абстракт/метаданные) и какой уровень доказательности у каждой.",
+          "Нужно резче развести условия превосходства (когда) и данные проверки (на чём) в ответе."
+        ],
+        "comments": [
+          {
+            "span": "прямое сравнение «Volterra/DBP против линейной CDC» подтверждается только частично.",
+            "issue": "Не сказано явно, что Volterra отсутствует в коллекции/не подтверждён.",
+            "fix": "Добавить явное предложение: в коллекции нет статьи с Volterra-сравнением; evidence только для DBP."
+          },
+          {
+            "span": "проверка в [1] выполнена на симуляциях RZ-QPSK...",
+            "issue": "Условия и данные слиты в один абзац; читателю трудно извлечь ответ на вопрос.",
+            "fix": "Разделить на два явных маркера в тексте: «условия» и «данные/проверка»."
+          },
+          {
+            "span": "Отдельно остаётся [4]...",
+            "issue": "Нужно указать статус чтения всех источников, не только [4].",
+            "fix": "В начале или в конце дать прозрачный статус: прочитан абстракт/метаданные/недоступен текст."
+          }
+        ],
+        "pass": false
+      },
+      {
+        "round": 2,
+        "answers_question": true,
+        "score": 84,
+        "summary": "Переписанный текст прямо отвечает на вопрос: разделяет условия и данные, явно фиксирует отсутствие Volterra и ограничение по доступности текстов.",
+        "gaps": [],
+        "comments": [],
+        "pass": true
+      }
+    ]
+  },
+  "artifacts": {
+    "report_md": "report.md",
+    "findings_json": "findings.json",
+    "similarity_json": "similarity.json",
+    "related_work_draft_md": "related_work.draft.md",
+    "related_work_md": "related_work.md",
+    "rw_critique_json": "rw_critique.json"
+  }
+}

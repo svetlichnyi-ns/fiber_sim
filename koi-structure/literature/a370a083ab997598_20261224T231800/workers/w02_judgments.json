@@ -1,0 +1,26 @@
+{
+  "worker_id": "w02",
+  "judgments": [
+    {
+      "their_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "my_paper_title": "Digital signal processing for coherent optical communication systems",
+      "similar": false,
+      "confidence": 0.25,
+      "rationale": "Текст Savory недоступен; по названию тема близка (DSP для когерентных систем), но совпадение решения с DBP не подтверждается."
+    },
+    {
+      "their_paper_title": "Capacity limits of optical fiber networks",
+      "my_paper_title": "Digital signal processing for coherent optical communication systems",
+      "similar": false,
+      "confidence": 0.3,
+      "rationale": "Нет текста Savory; Essiambre — теоретический предел ёмкости, вероятно другой тип вклада."
+    },
+    {
+      "their_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "my_paper_title": "Digital signal processing for coherent optical communication systems",
+      "similar": false,
+      "confidence": 0.3,
+      "rationale": "Нет текста Savory; Agrawal — обзор нелинейной физики волокна, а не DSP-компенсация."
+    }
+  ]
+}

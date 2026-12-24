@@ -1,0 +1,25 @@
+{
+  "worker_id": "w04",
+  "findings": [
+    {
+      "paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "paper_url": "https://doi.org/10.1364/JOSAB.28.000A1",
+      "answer": "Обзор по нелинейной оптике волокна даёт физическую основу: нелинейные эффекты (SPM, XPM, FWM, стимулированное рамановское рассеяние) существенны при распространении импульсов и описываются NLSE. Это объясняет, почему линейная CDC (компенсация только дисперсии) недостаточна в нелинейном режиме, но статья не содержит сравнения алгоритмов Volterra/DBP vs CDC и не приводит экспериментальных наборов данных для такого сравнения.",
+      "solution_summary": "Исторический/физический обзор нелинейной волоконной оптики и NLSE-явлений (SPM/XPM/FWM/SRS), без алгоритмического сравнения DSP-компенсаторов.",
+      "quotes": [
+        {
+          "text": "This review begins with an historical introduction to the field of nonlinear fiber optics and then focuses on the propagation of short optical pulses inside optical fibers.",
+          "why": "Фиксирует жанр источника: обзор по физике нелинейной волоконной оптики."
+        },
+        {
+          "text": "The underlying nonlinear Schrodinger equation is used to discuss the nonlinear phenomenon of self-phase modulation that leads to the formation of solitons in the presence of anomalous dispersion.",
+          "why": "Показывает физическую модель (NLSE/SPM), из-за которой линейной компенсации дисперсии может быть недостаточно."
+        },
+        {
+          "text": "The last part describes applications resulting from nonlinear phenomena, such as cross-phase modulation, stimulated Raman scattering, and four-wave mixing.",
+          "why": "Перечисляет нелинейные эффекты, которые должны учитывать нелинейные компенсаторы."
+        }
+      ]
+    }
+  ]
+}

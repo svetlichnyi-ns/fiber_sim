@@ -1,0 +1,26 @@
+{
+  "worker_id": "w04",
+  "judgments": [
+    {
+      "their_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "my_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "similar": false,
+      "confidence": 0.75,
+      "rationale": "Ip&Kahn решают обратное NLSE численно (SSFM) для компенсации; Agrawal обзорно описывает NLSE/нелинейные эффекты. Связь причинно-следственная (физика -> компенсация), но решение не одинаковое."
+    },
+    {
+      "their_paper_title": "Digital signal processing for coherent optical communication systems",
+      "my_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "similar": false,
+      "confidence": 0.3,
+      "rationale": "Текст Savory недоступен; по названию это DSP-приёмник, а не обзор нелинейной физики."
+    },
+    {
+      "their_paper_title": "Capacity limits of optical fiber networks",
+      "my_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "similar": false,
+      "confidence": 0.62,
+      "rationale": "Обе учитывают Kerr-нелинейность/NLSE-физику, но Essiambre — capacity-limit анализ систем, Agrawal — обзор нелинейной волоконной оптики. Разные задачи и решения."
+    }
+  ]
+}

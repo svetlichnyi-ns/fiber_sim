@@ -1,0 +1,26 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Digital signal processing for coherent optical communication systems",
+      "my_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "similar": false,
+      "confidence": 0.35,
+      "rationale": "Оба про DSP/компенсацию в когерентных системах, но у Savory недоступен текст; нельзя подтвердить, что решение совпадает с DBP (обратное NLSE)."
+    },
+    {
+      "their_paper_title": "Capacity limits of optical fiber networks",
+      "my_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "similar": false,
+      "confidence": 0.72,
+      "rationale": "Essiambre оценивает предел ёмкости fiber channel с Kerr-нелинейностью и общие mitigation techniques; Ip&Kahn предлагают конкретный алгоритм DBP (асимметричный SSFM) для компенсации. Общая проблема, но разный класс решения."
+    },
+    {
+      "their_paper_title": "Nonlinear fiber optics: its history and recent progress",
+      "my_paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "similar": false,
+      "confidence": 0.78,
+      "rationale": "Agrawal — физический обзор NLSE/нелинейных эффектов; Ip&Kahn используют обратное NLSE как прикладной DSP-алгоритм компенсации. Это основа и применение, а не одинаковое решение."
+    }
+  ]
+}

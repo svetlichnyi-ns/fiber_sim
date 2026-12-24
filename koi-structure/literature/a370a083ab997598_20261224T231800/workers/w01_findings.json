@@ -1,0 +1,25 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "Compensation of dispersion and nonlinear impairments using digital backpropagation",
+      "paper_url": "https://doi.org/10.1109/JLT.2008.927791",
+      "answer": "DBP (цифровая обратная propagate-модель) превосходит чисто линейную компенсацию в сценариях, где доминируют совместно дисперсия и нелинейность волокна: BP компенсирует и дисперсию, и нелинейность при когерентном детектировании. Проверка выполнена на симуляциях RZ-QPSK в наземных системах с инлайн-усилением и дисперсионной компенсацией; выигрыши зависят от шага SSFM, частоты дискретизации и карты дисперсии.",
+      "solution_summary": "Цифровая backpropagation через неитеративный асимметричный SSFM для решения обратного NLSE; совместная компенсация дисперсии и керровской нелинейности.",
+      "quotes": [
+        {
+          "text": "We study the use of digital backpropagation (BP) in conjunction with coherent detection to jointly mitigate dispersion and fiber nonlinearity.",
+          "why": "Прямо формулирует цель DBP: совместная компенсация дисперсии и нелинейности (то, чего линейная CDC по определению не делает)."
+        },
+        {
+          "text": "We propose a noniterative asymmetric split-step Fourier method (SSFM) for solving the inverse nonlinear Schrodinger equation (NLSE).",
+          "why": "Описывает механизм нелинейной компенсации (обратное NLSE через SSFM)."
+        },
+        {
+          "text": "Using simulation results for RZ-QPSK transmitted over terrestrial systems with inline amplification and dispersion compensation, we obtain heuristics for the step size and sampling rate requirements, as well as the optimal dispersion map.",
+          "why": "Указывает условия/данные проверки: симуляции, RZ-QPSK, наземные системы с инлайн-усилением и дисперсионной компенсацией."
+        }
+      ]
+    }
+  ]
+}
