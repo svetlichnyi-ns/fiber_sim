@@ -1,0 +1,15 @@
+{
+  "project_id": "fiber-sim",
+  "card_id": "c-23264719",
+  "training_status": "completed",
+  "researcher_watch": {
+    "phase": "finished",
+    "tick": 9,
+    "last_check": "2026-12-24T18:12:30Z",
+    "last_summary": "Полный прогон завершён: exit_code=0, wall=933.33 s; 64 пары «метод × мощность»; Δ_CDC=12.92 дБ, G_Volt=1.45 дБ, наихудший EVM DBP=−24.26 дБ, BER DBP=0; вердикт §2 — принята."
+  },
+  "debugger": {
+    "last_check": "2026-12-24T17:55:00Z",
+    "pending_recommendation": null
+  }
+}
