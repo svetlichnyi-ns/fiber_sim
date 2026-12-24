@@ -1,0 +1,155 @@
+{
+  "skills": {
+    "arbor-agent-coordinator": {
+      "computedHash": "0e9e4b785e1374d215fa1ec1a93ffb47efe0ca816f27d3e48a69c44e9aaac873",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-executor": {
+      "computedHash": "00483268c86f82d7816ba473f8dedffa7c2e2f339001cce0545de20a09623e73",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-ideate": {
+      "computedHash": "16db7eaea709e966ab761cc895cbc21967b84d22c7ee24b06147e6bd22d6ebcb",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-merge-eval": {
+      "computedHash": "ee3c0e272a5e0389790c153b79c5b66f3028e0c0d11a96b1d87ccc41ea3bcddf",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-orchestrator": {
+      "computedHash": "802dc3d72075aae9035aaa80f7c90be2ee9eef219b5178e67e1da4db0449cac2",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-plugins-hitl-budget": {
+      "computedHash": "d550630cb19678140522154446114dc53ef7890d5ce2aa4e13544f50db712731",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-resume-report": {
+      "computedHash": "d91f4b3a3357dd5498fc257d3a48916031342dfa4d895627b4796862c9986695",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-search": {
+      "computedHash": "5f4ebc1a15ea13dbd4c1aed52c6f1cbbe8a6705e32a4ba5def5fcf4df3185484",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-setup-intake": {
+      "computedHash": "229bb43e4751df9c16910bc32319ee319cd454e51fbcc9255b05139a6f120509",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-agent-tools": {
+      "computedHash": "73225728e0f845aff91d92b558a98d40be960caab793866fc8d01ce1902463b6",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "arbor-research-agent": {
+      "computedHash": "ef0bef88695826dfa4aff695679dff5db9f42ae093c9063c115dcde807f4f657",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-agent-chat": {
+      "computedHash": "a5173e8314a2a10b36711415b577660866d67264716e31135c8a6d3544ea0ee2",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-arbor-autoresearch": {
+      "computedHash": "220390cf0bd1007b578c91a9501aaccc04f7fc1349481a84ee874cf578e9976e",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-card-autoresearch": {
+      "computedHash": "593794d83092ecf149b9c327c09cd37dedf36e23b19898fc98594453f3ff979c",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-create-project-skill": {
+      "computedHash": "f585643b78e451f4447fefa3ad37ec3fde55d152d3600ebff50a90236e938dbf",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-cryri-jobs": {
+      "computedHash": "3b6682429a28485e4ba5d7da55752686cee3cf7ca77b324e1a69f725467a68a0",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-done-research": {
+      "computedHash": "70c3079f6eb91c0cb8b6a968abb8bf3ed02f9d42ee92726a49a8b803dc2f8437",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-execute-card": {
+      "computedHash": "b39bd0515290da2ae3dc36b7d930f998b0ee38a8065d0f648874194323982f3e",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-grill-experiment": {
+      "computedHash": "fd3c550439327c2409af8afa5e41b9f8c4fac81565a2f309281ee722821a0f2e",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-knowledge-curator": {
+      "computedHash": "16575c482ac1e56bb474f18901f90746cbbdb4e61e33967460a482a19a108b74",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-paper": {
+      "computedHash": "24704d282ded76d7dd1f242b2ab290920f5b716ded7d71c9c9da344d8d3b48fb",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-project-onboard": {
+      "computedHash": "e9ea3570637407193129a3cdcce174d57ac3d4fbb0d51ca77245613061c12a5b",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-project-sync": {
+      "computedHash": "e76d2d09fb1c75eac92fdb54ae41fa02e40dabc7bf42b66ac779a37c0c44067a",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-prose-style": {
+      "computedHash": "473ab9563c7af5f103308c4ad46ecdfab0c11a51d3f82764d62b802bbff4d888",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-reader-rewrite": {
+      "computedHash": "62ed3ee91347a9091f7f94648430710f126e2630883ec272b889717a3e70d04e",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-related-work": {
+      "computedHash": "993a9e7bf218e8425b5bd58da54c074e3f3fa22aae788154fb4615ea7701606f",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-report-review": {
+      "computedHash": "67a5a3ad09c27fea286e492addcdf06d8061153786f01c655ca703a24cf5d499",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "koi-skill-diagram": {
+      "computedHash": "a8bc2bff78c0c57b8f9f6bca3664a037947decfab116ca9d0f77e0b791d7f0b0",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "literature-cluster-orchestrator": {
+      "computedHash": "186d1cab649f923bad2602f0ef4290bfe08b63a18fa6f92087391fcb57ee48b0",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    },
+    "run-monitor": {
+      "computedHash": "810405de1094c9382b745c2d70957f5a0128f96e649cf759aefe9fca46422542",
+      "source": "../ResearcherOS/agents/skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
