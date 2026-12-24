@@ -1,10 +1,14 @@
 ---
 id: fiber-sim
 title: Методы компенсации искажений в волоконно-оптической линии
-description: Сравнение SSFM-моделирования и методов компенсации (baseline, CDC, CDC+Volterra, DBP) по BER/EVM
+description: Сравнение SSFM-моделирования и методов компенсации (baseline, CDC, CDC+Volterra,
+  DBP) по BER/EVM
+updated: '2026-12-24T16:56:13Z'
+format: koi/1
+card_tags: []
+card_tag_colors: {}
 git_repo: true
 git_sync_branch: koi/research
-format: koi/1
 ---
 
 # direction: n-fiber-compensation
@@ -21,11 +25,11 @@ format: koi/1
 
 ### method: m-power-sweep
 
-Свип мощности: BER/EVM для baseline, CDC, CDC+Volt, DBP
+Свип мощности BER и EVM для baseline, CDC, CDC+Volt, DBP
 
 Первый метод по выбору пользователя: общий протокол свипа мощности запуска с расчётом BER и EVM (дБ) для всех четырёх реализованных методов и построением графиков BER/EVM от мощности и созвездий (`main.py`, `metrics.py`, `plots.py`). Задачи и прогоны размещаются в канбане метода.
 
 <!-- koi:kanban board-m-power-sweep -->
 | backlog | running | done |
 | --- | --- | --- |
-| | | |
+| Зависимость BER и EVM от мощности запуска для четырёх методов компенсации <!-- id:c-23264719 created:2026-12-24T16:56:13Z updated:2026-12-24T16:56:13Z desc:Сравнение методов baseline, CDC, CDC+Volt и DBP при мощности запуска −5…+10 dBm: проверить ограничение линейной CDC нелинейностью Керра и выигрыш нелинейных методов. --> |  |  |
