@@ -1,0 +1,15 @@
+{
+  "id": "c-9f85e8ad",
+  "board_id": "board-m-power-sweep",
+  "column_id": "done",
+  "title": "Порог устойчивости LMS при свипе mu и M",
+  "description": "Проверить H1: найти критические mu и M и предел устойчивости DD-LMS в CDC+Volt на QPSK/OSNR 25 дБ, оценить расширение окна мощности нормировкой шага.",
+  "tags": [],
+  "depends_on": [],
+  "linked_node_id": null,
+  "created_at": "2026-12-24T21:43:57Z",
+  "updated_at": "2026-12-24T21:43:57Z",
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "m-power-sweep"
+}

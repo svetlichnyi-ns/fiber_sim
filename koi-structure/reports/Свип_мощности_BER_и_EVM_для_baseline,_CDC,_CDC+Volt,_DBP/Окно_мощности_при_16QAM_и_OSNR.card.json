@@ -1,0 +1,15 @@
+{
+  "id": "c-9b8169c6",
+  "board_id": "board-m-power-sweep",
+  "column_id": "done",
+  "title": "Окно мощности при 16QAM и OSNR",
+  "description": "Проверить H2: как смена модуляции (16QAM) и OSNR (20/25/30 дБ) сдвигает порог деградации CDC и окно выигрыша CDC+Volt и DBP.",
+  "tags": [],
+  "depends_on": [],
+  "linked_node_id": null,
+  "created_at": "2026-12-24T21:54:42Z",
+  "updated_at": "2026-12-24T21:54:42Z",
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "m-power-sweep"
+}

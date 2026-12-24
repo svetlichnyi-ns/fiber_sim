@@ -7,6 +7,18 @@
       "card_id": "c-23264719",
       "method_title": "Свип мощности BER и EVM для baseline, CDC, CDC+Volt, DBP",
       "fp": "12305e304ba6bdb5"
+    },
+    "rq-264b6a0c": {
+      "question": "При каких mu и M DD-LMS в CDC+Volt теряет устойчивость и расширяет ли нормировка шага окно по мощности относительно CDC (QPSK, 32 GBd, 5×80 км, OSNR 25 дБ)?",
+      "card_id": "c-9f85e8ad",
+      "method_title": "Свип мощности BER и EVM для baseline, CDC, CDC+Volt, DBP",
+      "fp": "d1db3952a56f2b17"
+    },
+    "rq-522d01e1": {
+      "question": "Как смена модуляции (QPSK → 16QAM) и OSNR (20/25/30 дБ) сдвигает порог деградации CDC и окно CDC+Volt/DBP по мощности запуска?",
+      "card_id": "c-9b8169c6",
+      "method_title": "Свип мощности BER и EVM для baseline, CDC, CDC+Volt, DBP",
+      "fp": "526564e012f2db49"
     }
   },
   "docs": {}
