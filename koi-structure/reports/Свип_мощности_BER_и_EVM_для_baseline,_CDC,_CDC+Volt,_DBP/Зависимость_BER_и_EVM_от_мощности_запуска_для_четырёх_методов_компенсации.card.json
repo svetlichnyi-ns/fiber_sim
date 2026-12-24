@@ -1,14 +1,14 @@
 {
   "id": "c-23264719",
   "board_id": "board-m-power-sweep",
-  "column_id": "backlog",
+  "column_id": "done",
   "title": "Зависимость BER и EVM от мощности запуска для четырёх методов компенсации",
   "description": "Сравнение методов baseline, CDC, CDC+Volt и DBP при мощности запуска −5…+10 dBm: проверить ограничение линейной CDC нелинейностью Керра и выигрыш нелинейных методов.",
   "tags": [],
   "depends_on": [],
   "linked_node_id": null,
   "created_at": "2026-12-24T16:56:13Z",
-  "updated_at": "2026-12-24T16:56:13Z",
+  "updated_at": "2026-12-24T18:16:31Z",
   "pinned": false,
   "favorite": false,
   "owner_node_id": "m-power-sweep"
